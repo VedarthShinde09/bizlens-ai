@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BizLens AI — Sign in</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="bg-field">
+    <div class="grid-dots"></div>
+    <div class="scanline"></div>
+    <svg viewBox="0 0 1000 400" preserveAspectRatio="none">
+      <path class="trace-line" d="M0,300 L100,280 L180,320 L260,200 L340,240 L420,120 L500,180 L580,90 L660,150 L740,60 L820,110 L900,40 L1000,80" />
+      <path class="trace-line secondary" d="M0,350 L120,330 L220,360 L320,280 L420,300 L520,220 L620,260 L720,180 L820,210 L1000,150" />
+    </svg>
+  </div>
+
+  <nav class="topnav">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" width="16" height="16">
+          <circle cx="10.5" cy="10.5" r="6.5" stroke="#08110D" stroke-width="2"/>
+          <line x1="15.5" y1="15.5" x2="20.5" y2="20.5" stroke="#08110D" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="10.5" cy="10.5" r="2.4" fill="#08110D"/>
+        </svg>
+      </div>
+      BizLens AI
+    </div>
+  </nav>
+
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="login-mark">
+        <svg viewBox="0 0 24 24" fill="none" width="22" height="22">
+          <circle cx="10.5" cy="10.5" r="6.5" stroke="#08110D" stroke-width="2"/>
+          <line x1="15.5" y1="15.5" x2="20.5" y2="20.5" stroke="#08110D" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="10.5" cy="10.5" r="2.4" fill="#08110D"/>
+        </svg>
+      </div>
+      <div class="login-title">Welcome back</div>
+      <div class="login-subtitle">Sign in to analyze your business data</div>
+
+      <form id="loginForm">
+        <div class="field-group">
+          <label class="field-label" for="email">Email</label>
+          <input class="field-input" type="email" id="email" placeholder="you@company.com" required>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="password">Password</label>
+          <input class="field-input" type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="error-text" id="errorMsg">Enter a valid email and password to continue.</div>
+
+        <button type="submit" class="login-btn">Sign in</button>
+      </form>
+
+      <div class="login-divider">or</div>
+
+      <div class="login-footer">
+        Don't have an account? <a href="#" id="signupLink">Create one</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
